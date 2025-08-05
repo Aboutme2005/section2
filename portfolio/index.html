@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Portfolio<span>.</span></div>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Project</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="home-content">
+      <h2>Hello, It's Me</h2>
+      <h1>Mahek Mishra</h1>
+      <h2>And I'm a <span class="text">Front developer|</span></h2>
+      <p>I'm a web Designer with extensive experience . <br>
+        Expertise is to create and website design, Frontend design, and many more...
+      </p>
+      <div class="home-sci">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        
+      </div>
+      <a href="#" class="btn-box">More About Me</a>
+
+    </div>
+    
+    <div class="image-glow">
+      
+      <img src="2mhk.jpeg" alt="profile photo">
+    </div>
+    
+  </section>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <section class="about" id="about">
+   <div class="about-img">
+    <img src="2mhk.jpeg" alt="About Me Photo" />
+  </div> 
+
+  <div class="about-content">
+    <h2>About<span>Me</span></h2>
+    <h3>Full Stack Developer!</h3>
+    <p>
+      I am a skilled web designer . My passion lies in
+      creating captivating website designs and implementing them through frontend development.
+      I take pride in staying up-to-date with current design trends and leveraging my creativity
+      to produce visually appealing and user-friendly websites. Throughout my career,
+      
+      <br /><br />
+      
+     I believe that a well-designed website should not only look visually
+      appealing but also provide a smooth and enjoyable interaction for visitors.
+      <br /><br />
+      When starting a new project, I thoroughly research and analyze the target audience and the
+      client’s specific requirements. This enables me to tailor my designs to meet their expectations
+      and deliver a unique online presence that aligns with their brand identity.
+    </p>
+    <a href="#" class="btn-box">More About Me</a>
+  </div>
+</section>
+<section class="services">
+  <h2 class="section-title">My <span>Services</span></h2>
+
+  <div class="services-container">
+    <div class="service-card">
+      <i class="fas fa-code"></i>
+      <h3>Web Design</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla nibh, tincidunt sit amet sapien quis.</p>
+      <a href="#">Learn more</a>
+    </div>
+
+    <div class="service-card">
+      <i class="fas fa-object-group"></i>
+      <h3>UI/UX Design</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla nibh, tincidunt sit amet sapien quis.</p>
+      <a href="#">Learn more</a>
+    </div>
+
+    <div class="service-card">
+      <i class="fab fa-app-store-ios"></i>
+      <h3>App Design</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nulla nibh, tincidunt sit amet sapien quis.</p>
+      <a href="#">Learn more</a>
+    </div>
+  </div>
+</section>
+
+<script src="https://unpkg.com/scrollreveal"></script>
+<section class="skills" id="skills">
+  <h2 class="section-title">My <span>Skills</span></h2>
+
+  <div class="skills-container">
+    <!-- Technical Skills -->
+    <div class="technical-skills">
+      <h3>Technical Skills</h3>
+
+      <div class="skill">
+        <span>HTML</span>
+        <div class="progress-bar">
+          <div class="progress" style="width: 0%">0%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>CSS</span>
+        <div class="progress-bar">
+          <div class="progress" style="width: 0%">0%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="progress-bar">
+          <div class="progress" style="width: 0%">0%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Python</span>
+        <div class="progress-bar" >
+          <div class="progress" style="width: 0%">0%</div>
+        </div>
+      </div>
+    </div>
+
+    <!.........Professional Skills ....>
+    <div class="professional-skills">
+      <h3>Professional Skills</h3>
+      <div class="circle-container">
+        <div class="circle" data-percent="90">
+          <svg><circle cx="40" cy="40" r="35"></circle></svg>
+          <div class="number">0%</div>
+          <p>Creativity</p>
+        </div>
+
+        <div class="circle" data-percent="85">
+          <svg><circle cx="40" cy="40" r="35"></circle></svg>
+          <div class="number">0%</div>
+          <p>Communication</p>
+        </div>
+
+        <div class="circle" data-percent="75">
+          <svg><circle cx="40" cy="40" r="35"></circle></svg>
+          <div class="number">0%</div>
+          <p>Problem Solving</p>
+        </div>
+
+        <div class="circle" data-percent="85">
+          <svg><circle cx="40" cy="40" r="35"></circle></svg>
+          <div class="number">0%</div>
+          <p>Teamwork</p>
+        </div>
+      </div> 
+    </div>
+  </div>
+</section>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const progressBars = document.querySelectorAll(".technical-skills .progress");
+  const circles = document.querySelectorAll(".circle");
+
+  const animateSkills = () => {
+    // Animate technical bars
+    progressBars.forEach((bar, index) => {
+      const target = [90, 75, 80, 85][index];
+      let current = 0;
+      const interval = setInterval(() => {
+        if (current >= target) {
+          clearInterval(interval);
+        } else {
+          current++;
+          bar.style.width = current + "%";
+          bar.textContent = current + "%";
+        }
+      }, 15);
+    });
+
+    // Animate circular skills
+    circles.forEach(circle => {
+      const percent = parseInt(circle.getAttribute("data-percent"));
+      const number = circle.querySelector(".number");
+      const svgCircle = circle.querySelector("svg circle");
+      const totalLength = 220;
+      const offset = totalLength - (percent / 100) * totalLength;
+
+      svgCircle.style.strokeDashoffset = offset;
+
+      let count = 0;
+      const countInterval = setInterval(() => {
+        if (count >= percent) {
+          clearInterval(countInterval);
+        } else {
+          count++;
+          number.textContent = count + "%";
+        }
+      }, 15);
+    });
+  };
+
+  // Trigger animation on scroll into view
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateSkills();
+        observer.disconnect(); // Run once
+      }
+    });
+  }, { threshold: 0.5 });
+
+  const skillsSection = document.querySelector(".skills");
+  if (skillsSection) {
+    observer.observe(skillsSection);
+  }
+});
+</script>
+
+<section id="projects" class="projects">
+  <h2 class="section-title">Latest <span>Projects</span></h2>
+
+  <div class="project-grid">
+    <div class="project-box">
+      <img src="data:image/jpeg;base64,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" alt="Project 1">
+      <div class="project-overlay">
+        <h3>Web Design</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <a href="https://example.com/project1" target="_blank"><i class="fas fa-up-right-from-square"></i></a>
+      </div>
+    </div>
+
+    <div class="project-box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTw6o6v5hG67sLheDsWLZ8ug2Slcp6yHffMA&s" alt="Project 2">
+      <div class="project-overlay">
+        <h3>Landing Page</h3>
+        <p>Responsive layout and animated elements.</p>
+        <a href="https://example.com/project2" target="_blank"><i class="fas fa-up-right-from-square"></i></a>
+      </div>
+    </div>
+
+    <div class="project-box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb_7Fl_ZUjEi6t3r6vVXTyD1NkZVbuL8fSLQ&s" alt="Project 3">
+      <div class="project-overlay">
+        <h3>Portfolio</h3>
+        <p>Personal brand website showcasing skills.</p>
+        <a href="https://example.com/project3" target="_blank"><i class="fas fa-up-right-from-square"></i></a>
+      </div>
+    </div>
+
+    <!-- Add more project-box divs as needed -->
+  </div>
+</section>
+<section id="contact" class="contact">
+  <div class="contact-container">
+    <div class="contact-left">
+      <h2><span>Contact</span> Me</h2>
+      <h3>Let's work Together</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem in sed, 
+        aliquid molestias perspiciatis expedita aperiam magnam qui repellendus nobis enim.
+      </p>
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> contact@gmail.com</p>
+        <p><i class="fas fa-phone"></i> 0123456789</p>
+      </div>
+      <div class="contact-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="contact-right">
+      <form action="#">
+        <input type="text" placeholder="Enter Your Name" required />
+        <input type="email" placeholder="Enter Your Email" required />
+        <input type="text" placeholder="Enter Your Subject" />
+        <textarea rows="6" placeholder="Enter Your Message" required></textarea>
+        <button type="submit" class="btn-submit">Submit</button>
+      </form>
+    </div>
+  </div>
+  <p class="footer">Developed with love by Mahek © 2025</p>
+</section>
+
+
+
+
+
+</body>
+</html>
